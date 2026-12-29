@@ -1,16 +1,15 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
-<link rel="stylesheet" href="style.css">
-  
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- Header -->
     <header>
         <h1>My Portfolio</h1>
         <p>Welcome to My Personal Website</p>
@@ -18,6 +17,7 @@
              alt="Profile placeholder image">
     </header>
 
+    <!-- Navigation -->
     <nav>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
@@ -25,12 +25,14 @@
         <a href="#contact">Contact</a>
     </nav>
 
+    <!-- About Section -->
     <section id="about">
         <h2>About Me</h2>
         <p>Hello! I am a student learning web development.
            I enjoy creating websites using HTML and CSS.</p>
     </section>
 
+    <!-- Skills Section -->
     <section id="skills">
         <h2>My Skills</h2>
         <ul>
@@ -41,10 +43,12 @@
         </ul>
     </section>
 
+    <!-- Projects Section -->
     <section id="projects">
         <h2>My Projects</h2>
 
         <div class="projects">
+
             <div class="card">
                 <h3>Project 1</h3>
                 <p>Personal Portfolio Website</p>
@@ -59,32 +63,48 @@
                 <h3>Project 3</h3>
                 <p>Simple Calculator Design</p>
             </div>
+
         </div>
     </section>
 
+    <!-- Contact Section -->
     <section id="contact">
         <h2>Contact Me</h2>
 
         <form>
-            <label>Name:</label>
-            <input type="text" placeholder="Enter your name"
-                   required>
+            <label for="name">Name:</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name" required>
 
-            <label>Email:</label>
-            <input type="email" placeholder="Enter your email"
-                   required>
+            <label for="email">Email:</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
 
-            <label>Message:</label>
-            <textarea placeholder="Enter your message"
+            <label for="message">Message:</label>
+            <textarea id="message"
+                      placeholder="Enter your message"
                       rows="5" required></textarea>
 
             <button type="submit">Send Message</button>
         </form>
     </section>
 
+    <!-- Footer -->
     <footer>
         <p>© 2026 My Portfolio. All Rights Reserved.</p>
     </footer>
+
+    <!-- Dark and Light Mode Button -->
+    <button type="button" id="themeToggle">
+        🌙 Dark Mode
+    </button>
+
+    <!-- Back to Top Button -->
+    <button type="button" id="backToTop"
+            aria-label="Back to top">↑</button>
+
+    <!-- JavaScript Connection -->
+    <script src="script.js"></script>
 
 </body>
 </html>
